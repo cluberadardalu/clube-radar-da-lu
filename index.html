@@ -65,5 +65,7 @@ if (numero != null) {
  finally { botao.disabled=false; botao.textContent='CONCLUIR CADASTRO'; }
 });
 </script>
-</body>
+<script>
+(()=>{const endpoint='https://tqlzvwrxgqouwynfnqgs.supabase.co/functions/v1/registrar-evento-site';const q=new URLSearchParams(location.search);const data={origem:q.get('utm_source')||q.get('ref')||'direto',campanha:q.get('utm_campaign')||''};const page=location.pathname.endsWith('ofertas.html')?'ofertas':'cadastro';const send=evento=>{const payload=JSON.stringify({...data,evento,pagina:page});if(navigator.sendBeacon){navigator.sendBeacon(endpoint,new Blob([payload],{type:'application/json'}));}else{fetch(endpoint,{method:'POST',headers:{'Content-Type':'application/json'},body:payload,keepalive:true}).catch(()=>{});}};send('pagina');document.addEventListener('click',e=>{const a=e.target.closest('a[href*="chat.whatsapp.com"]');if(a){send('whatsapp');}});})();
+</script></body>
 </html>
