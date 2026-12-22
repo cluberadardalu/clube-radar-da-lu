@@ -1,9 +1,9 @@
 <!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Conversor Rakuten | Radar da Lu</title><style>*{box-sizing:border-box}body{margin:0;background:#10100e;color:#f8f2e6;font:16px system-ui,sans-serif}main{max-width:650px;margin:auto;padding:24px 16px 50px}header{margin:10px 0 25px}small,p.hint{font-size:13px;color:#c4bba9;line-height:1.5}h1{font-size:30px;margin:8px 0}h2{font-size:19px;margin:0 0 12px}.brand,summary{color:#e4c37a;font-weight:bold}section,details{background:#1d1b17;border:1px solid #55472e;border-radius:16px;padding:18px;margin:14px 0}label{display:block;font-size:14px;font-weight:600;margin:14px 0 6px}input,textarea{width:100%;padding:13px;background:#10100f;border:1px solid #665d4f;border-radius:9px;color:white;font:inherit;resize:vertical}button,a.button{display:block;width:100%;padding:13px;border:0;border-radius:10px;font:inherit;font-weight:750;background:#e4c37a;color:#201609;cursor:pointer;margin-top:10px;text-align:center;text-decoration:none}.secondary{background:#302b23!important;color:#f8e7bd!important}.share{background:#25d366;color:#092817}#status{color:#e4c37a;overflow-wrap:anywhere}.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}#result[hidden]{display:none}a{color:#e4c37a}</style></head><body><main>
-<header><div class="brand">RADAR DA LU • FERRAMENTAS</div><h1>Conversor de ofertas</h1><p class="hint">Netshoes e Zattini • Rakuten</p></header>
+<header><div class="brand">RADAR DA LU • FERRAMENTAS</div><h1>Conversor de ofertas</h1><p class="hint">Cole a oferta, gere seu link e compartilhe • Rakuten</p></header>
 <details id="config"><summary>Configurar afiliado (uma vez por aparelho)</summary><label for="pid">Identificador Rakuten</label><input id="pid" maxlength="11" placeholder="11 caracteres" autocomplete="off"><label for="zmid">MID Zattini (opcional)</label><input id="zmid" inputmode="numeric" placeholder="Confirme no painel Rakuten"><button id="save">Salvar configuração</button><p class="hint">O identificador fica salvo neste navegador. Não informe senha nem token. Para a Zattini, confira o MID em um deep link gerado no seu painel.</p></details>
-<section><h2>1. Converter link</h2><label for="raw">Link do produto, XetLinks, Clube Kotas ou deep link Rakuten</label><textarea id="raw" rows="4" placeholder="https://www.netshoes.com.br/p/..."></textarea><button id="generate">Gerar meu link</button><p id="status" role="status" aria-live="polite" style="padding:12px;border:1px solid #665d4f;border-radius:8px;min-height:44px">Pronto para converter. Cole o link e toque em Gerar.</p><p class="hint">Links curtos da XetLinks e do Clube Kotas: resolução automática quando disponível. Outros links: abra primeiro até chegar ao produto. A ferramenta preserva tamanho e vendedor quando informados na URL.</p></section>
-<section id="result" hidden><h2>2. Seu link comissionado</h2><textarea id="output" rows="4" readonly></textarea><button id="copyLink">Copiar meu link</button><a id="test" class="button secondary" target="_blank" rel="noopener noreferrer">Testar destino</a><h2 style="margin-top:24px">3. Montar divulgação</h2><label for="name">Nome do produto</label><input id="name" placeholder="Tênis, roupa..."><div class="grid"><div><label for="price">Preço confirmado</label><input id="price" placeholder="R$ 169,90"></div><div><label for="coupon">Cupom confirmado</label><input id="coupon" placeholder="Opcional"></div></div><button id="make">Montar mensagem</button><label for="message">Mensagem editável</label><textarea id="message" rows="8"></textarea><button id="copyMessage">Copiar mensagem</button><button id="share" class="share">Compartilhar no WhatsApp</button><p class="hint">Confirme o destino, preço e cupom antes de divulgar. A comissão depende das regras e da atribuição da venda.</p></section>
-<footer><small>Versão 1.3 • XetLinks e Clube Kotas • Sem disparo automático ou busca de cupons. <a href="https://pubhelp.rakutenadvertising.com/hc/pt-br/articles/11459139039373-Criar-Deep-Links-Manualmente">Documentação Rakuten</a></small></footer>
+<section><h2>Cole a oferta</h2><label for="raw">Link ou mensagem inteira do grupo de ofertas</label><textarea id="raw" rows="4" placeholder="Cole o link XetLinks, Clube Kotas, Netshoes ou Zattini, ou toda a mensagem do WhatsApp..."></textarea><button id="generate">Gerar oferta completa</button><p id="status" role="status" aria-live="polite" style="padding:12px;border:1px solid #665d4f;border-radius:8px;min-height:44px">Cole a oferta e toque em Gerar oferta completa.</p><p class="hint">O conversor busca os dados disponíveis na loja e gera seu link. Se o preço ou cupom não aparecer, cole a mensagem completa do grupo.</p></section>
+<section id="result" hidden><h2>Oferta pronta para revisar</h2><img id="productImage" hidden alt="Foto do produto" style="width:100%;max-height:240px;object-fit:contain;background:white;border-radius:12px;margin-bottom:10px"><a id="imageLink" hidden target="_blank" rel="noopener noreferrer">Abrir foto do produto</a><p class="hint" id="offerStatus" role="status"></p><label for="output">Seu link de afiliado</label><textarea id="output" rows="4" readonly></textarea><button id="copyLink">Copiar meu link</button><a id="test" class="button secondary" target="_blank" rel="noopener noreferrer">Testar destino</a><details style="padding:12px;margin-top:20px"><summary>Revisar ou editar os dados</summary><label for="name">Nome do produto</label><input id="name" placeholder="Tênis, roupa..."><div class="grid"><div><label for="oldPrice">Preço anterior (se houver)</label><input id="oldPrice" placeholder="R$ 199,90"></div><div><label for="price">Preço anunciado</label><input id="price" placeholder="R$ 169,90"></div></div><div><label for="coupon">Cupom</label><input id="coupon" placeholder="Opcional"></div><label for="terms">Condições do cupom</label><input id="terms" placeholder="Validade e requisitos"><button id="make">Atualizar mensagem</button></details><label for="message">Mensagem editável</label><textarea id="message" rows="8"></textarea><button id="copyMessage">Copiar mensagem</button><button id="share" class="share">Compartilhar no WhatsApp</button><p class="hint">Confirme o destino, preço e cupom antes de divulgar. A comissão depende das regras e da atribuição da venda.</p></section>
+<footer><small>Versão 1.4 • Dados automáticos quando disponíveis • Sem disparo automático. <a href="https://pubhelp.rakutenadvertising.com/hc/pt-br/articles/11459139039373-Criar-Deep-Links-Manualmente">Documentação Rakuten</a></small></footer>
 </main><script>
 function convert(raw,id,zmid){
  if(!/^[A-Za-z0-9]{11}$/.test(id))throw Error("Configure seu identificador Rakuten de 11 caracteres.");
@@ -20,11 +20,67 @@ function convert(raw,id,zmid){
  return {store,link:"https://click.linksynergy.com/deeplink?id="+encodeURIComponent(id)+"&mid="+mid+"&murl="+encodeURIComponent(u.href)};
 }
 const $=id=>document.getElementById(id);let current=null;const status=s=>{$("status").textContent=s};
-try{$("pid").value=localStorage.getItem("radar_rakuten_id")||"";$("zmid").value=localStorage.getItem("radar_zmid")||""}catch{}if(!$("pid").value)$("config").open=true;
-status("Conversor pronto. Cole o endereço do produto e toque em Gerar meu link.");
+try{$("pid").value=localStorage.getItem("radar_rakuten_id")||"fbITRpuFg5E";$("zmid").value=localStorage.getItem("radar_zmid")||""}catch{}if(!$("pid").value)$("pid").value="fbITRpuFg5E";
+status("Cole o link ou a mensagem completa do grupo e toque em Gerar oferta completa.");
 $("save").onclick=()=>{try{if(!/^[A-Za-z0-9]{11}$/.test($("pid").value.trim()))throw Error("Confira o identificador.");if($("zmid").value.trim()&&!/^\d+$/.test($("zmid").value.trim()))throw Error("MID inválido.");try{localStorage.setItem("radar_rakuten_id",$("pid").value.trim());localStorage.setItem("radar_zmid",$("zmid").value.trim());status("Configuração salva.")}catch{status("Configuração válida para esta sessão; navegador bloqueou o armazenamento.")}$("config").open=false}catch(e){status(e.message)}};
-function make(){if(!current)return;const name=$("name").value.trim(),price=$("price").value.trim(),coupon=$("coupon").value.trim();$("message").value=["🔥 *OFERTA "+current.store.toUpperCase()+"*","",name||"Confira esta oferta!",price?"💰 *"+price+"*":"",coupon?"🎟️ Cupom: *"+coupon+"*":"","","🛒 "+current.link,"","Preço e disponibilidade sujeitos a alteração.","📡 *Radar da Lu | Ofertas*","🔗 Link de afiliado."].filter((v,i,a)=>v!==""||a[i-1]!=="").join("\n")}
-$("generate").onclick=async()=>{const btn=$("generate");btn.disabled=true;btn.textContent="Processando...";try{let raw=$("raw").value;const match=raw.match(/https?:\/\/[^\s<>"]+/i);if(match&&["promo.clubekotas.com.br","promo.xetlinks.com"].includes(new URL(match[0]).hostname)){status("Resolvendo link curto da oferta...");const res=await fetch("https://tqlzvwrxgqouwynfnqgs.supabase.co/functions/v1/resolver-link-radar",{method:"POST",headers:{"Content-Type":"application/json","Authorization":"Bearer "+"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InRxbHp2d3J4Z3FvdXd5bmZucWdzIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTQ1MTQ3OTQsImV4cCI6MjExMDA5MDc5NH0.dUkOK_euRYG3ToMPCfG_pGf5rSh7OnZWll-C9PbeEYk"},body:JSON.stringify({url:match[0].replace(/[),.;]+$/,"")}),signal:AbortSignal.timeout(28000)});const data=await res.json();if(!res.ok||!data.url)throw Error(data.error||data.message||"Não foi possível resolver o link curto. Abra no Safari.");raw=data.url;}current=convert(raw,$("pid").value.trim(),$("zmid").value.trim());$("output").value=current.link;$("test").href=current.link;$("result").hidden=false;$("name").value="";$("price").value="";$("coupon").value="";make();status("Link gerado para "+current.store+". Teste antes de divulgar.");$("result").scrollIntoView({behavior:"smooth",block:"start"})}catch(e){current=null;$("result").hidden=true;status(e.message);$("status").scrollIntoView({block:"center"});if(!$("pid").value.trim())$("config").open=true}finally{btn.disabled=false;btn.textContent="Gerar meu link"}};
+
+function money(n){return typeof n==="number"&&Number.isFinite(n)&&n>0?n.toLocaleString("pt-BR",{style:"currency",currency:"BRL"}):""}
+function slugName(url){try{const slug=new URL(url).pathname.split("/")[2].replace(/-[A-Z0-9]{3}-[A-Z0-9]{4}-[A-Z0-9]{3}(?:-[A-Z0-9]{1,5})?$/i,"").replace(/[-+]/g," ").trim();return slug?slug[0].toUpperCase()+slug.slice(1):""}catch{return ""}}
+function fromText(raw){
+ const lines=raw.split(/\r?\n/).map(s=>s.replace(/[*~_]/g,"").trim()).filter(Boolean),result={};
+ for(const line of lines){
+  const p=line.match(/(?:^|\s)(?:por(?:\s+apenas)?|preço(?:\s+atual)?|valor|apenas|agora)\s*:?\s*(R\$\s*[\d.]+,\d{2})/i);if(p&&!result.price)result.price=p[1];
+  const old=line.match(/(?:^|\s)de\s*:?\s*(R\$\s*[\d.]+,\d{2})/i);if(old&&!result.oldPrice)result.oldPrice=old[1];
+  const cup=line.match(/(?:cupom|c[oó]digo(?:\s+do cupom)?)\s*[:\-]\s*([A-Z0-9_-]{2,40})\s*$/i);if(cup&&!result.coupon)result.coupon=cup[1].toUpperCase();
+  const title=line.match(/(?:produto|item)\s*:\s*(.{5,180})/i);if(title&&!result.name)result.name=title[1];
+ }
+ return result;
+}
+let info={};
+function make(){if(!current)return;const name=$("name").value.trim(),price=$("price").value.trim(),old=$("oldPrice").value.trim(),coupon=$("coupon").value.trim(),terms=$("terms").value.trim();
+ const priceText=price? (info.from&&price===info.autoPrice?"💰 *A partir de "+price+"*":"💰 *"+price+"*"):"";
+ const couponNote=coupon&&terms?"📌 "+terms:"";
+ const message=["🔥 *OFERTA "+current.store.toUpperCase()+"*","",name||"Confira esta oferta!",...([info.category? "🏷️ "+info.category:"",old&&price?"❌ De: ~"+old+"~":"",priceText,coupon?"🎟️ Cupom: *"+coupon+"*":"",couponNote].filter(Boolean)),"","🛒 "+current.link,"","Preço, cupom e estoque sujeitos a alteração.","📡 *Radar da Lu | Ofertas*","🔗 Link de afiliado."];
+ $("message").value=message.join("\n");
+}
+const resolverUrl="https://tqlzvwrxgqouwynfnqgs.supabase.co/functions/v1/resolver-link-radar";
+const resolverToken="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InRxbHp2d3J4Z3FvdXd5bmZucWdzIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTQ1MTQ3OTQsImV4cCI6MjExMDA5MDc5NH0.dUkOK_euRYG3ToMPCfG_pGf5rSh7OnZWll-C9PbeEYk";
+$("generate").onclick=async()=>{
+ const btn=$("generate");btn.disabled=true;btn.textContent="Buscando sua oferta...";$("result").hidden=true;current=null;
+ try{
+  const raw=$("raw").value,match=raw.match(/https?:\/\/[^\s<>"]+/i);
+  if(!match)throw Error("Cole o link ou a mensagem completa da oferta.");
+  const original=match[0].replace(/[),.;]+$/,"");
+  const host=new URL(original).hostname;const isShort=["promo.clubekotas.com.br","promo.xetlinks.com"].includes(host);
+  status("Buscando produto, preço, foto e cupom na loja...");
+  let destination=original,offer={};const pasted=fromText(raw);
+  try{
+   const res=await fetch(resolverUrl,{method:"POST",headers:{"Content-Type":"application/json","Authorization":"Bearer "+resolverToken},body:JSON.stringify({url:original,details:true}),signal:AbortSignal.timeout(38000)});
+   const data=await res.json();if(!res.ok||!data.url)throw Error(data.error||"Não foi possível consultar a oferta.");destination=data.url;offer=data.offer||{};
+  }catch(err){if(isShort)throw err;}
+  current=convert(destination,$("pid").value.trim(),$("zmid").value.trim());
+  const target=new URL(current.link).searchParams.get("murl")||destination;
+  info={category:offer.category||"",from:!!offer.from,autoPrice:money(offer.price)};
+  $("output").value=current.link;$("test").href=current.link;
+  $("name").value=offer.name||pasted.name||slugName(target);
+  $("price").value=info.autoPrice||pasted.price||"";
+  $("oldPrice").value=money(offer.oldPrice)||(!info.autoPrice&&pasted.oldPrice?pasted.oldPrice:"");
+  $("coupon").value=offer.coupon||pasted.coupon||"";
+  $("terms").value=offer.coupon?[offer.couponBenefit,offer.couponTerms].filter(Boolean).join(" • "):pasted.coupon?"Cupom informado na mensagem original; confira as condições.":"";
+  $("productImage").hidden=!offer.image;$("productImage").removeAttribute("src");
+  $("imageLink").hidden=!offer.image;$("imageLink").removeAttribute("href");
+  if(offer.image){$("productImage").src=offer.image;$("imageLink").href=offer.image;}
+  const missing=[];if(!$("price").value)missing.push("preço");if(!$("coupon").value)missing.push("cupom (se houver)");
+  $("offerStatus").textContent=offer.source==="loja"?"Dados lidos na loja. Confira valores, tamanho e condições antes de postar.": "A loja não retornou os dados nesta consulta. Usamos o texto colado e o nome do endereço quando possível; confirme antes de divulgar.";
+  if(!info.autoPrice&&pasted.price)$("offerStatus").textContent+=" Preço extraído da mensagem, não verificado na loja.";
+  if(!offer.coupon&&pasted.coupon)$("offerStatus").textContent+=" Cupom extraído da mensagem, não verificado na loja.";
+  $("result").hidden=false;make();
+  status(missing.length?"Link e mensagem gerados. Confira "+missing.join(" e ")+".":"Oferta e link gerados. Confira e compartilhe.");
+  $("result").scrollIntoView({behavior:"smooth",block:"start"});
+ }catch(e){current=null;$("result").hidden=true;status(e.message);$("status").scrollIntoView({block:"center"});if(!$("pid").value.trim())$("config").open=true;}
+ finally{btn.disabled=false;btn.textContent="Gerar oferta completa";}
+};
+for(const id of ["name","price","oldPrice","coupon","terms"])$(id).addEventListener("input",make);
 async function copy(el){try{await navigator.clipboard.writeText(el.value);status("Copiado!")}catch{el.focus();el.select();status("Selecione e copie manualmente.")}}
 $("copyLink").onclick=()=>copy($("output"));$("make").onclick=make;$("copyMessage").onclick=()=>copy($("message"));$("share").onclick=()=>{if($("message").value.trim())window.open("https://wa.me/?text="+encodeURIComponent($("message").value),"_blank","noopener,noreferrer")};
 </script></body></html>
